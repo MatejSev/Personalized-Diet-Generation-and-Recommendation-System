@@ -1,0 +1,4 @@
+BASELINE EVALUATION
+===================
+Precision@10: 0.0365
+Diet Calories: 2177 kcal (Target 2000)

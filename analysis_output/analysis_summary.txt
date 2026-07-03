@@ -1,0 +1,21 @@
+
+======================================================================
+  DATA ANALYSIS RESULTS
+======================================================================
+BASIC DATA:
+- Number of recipes:              216,698
+- Number of interactions:         1,071,520
+- Average rating:                 4.66
+- Average calories per recipe:    421.6 kcal
+- Median prep time:               40 min
+
+CULTURE AND DIET REPRESENTATION:
+- Most popular diet:              low-carb (39,662 recipes)
+- Most popular cuisine:           american (29,202 recipes)
+
+MODEL MATRIX SIMULATION (K-Core pruning >= 5):
+- Interactions after pruning:     535,047
+- Active users:                   17,034
+- Rated recipes:                  40,027
+- Estimated matrix sparsity:      99.9215 %
+======================================================================
